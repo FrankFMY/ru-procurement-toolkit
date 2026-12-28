@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 — Unreleased
+## 0.1.1 — 2026-10-24
 
 - Corrected public author metadata.
 - Removed unnecessary location disclosure from the README.

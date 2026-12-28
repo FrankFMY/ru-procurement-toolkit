@@ -12,7 +12,9 @@ npm install ru-procurement-toolkit
 # or: bun add ru-procurement-toolkit
 ```
 
-The current source prepares 0.1.1; check the exact version on npm before depending on a correction described below. Existing published versions and their artifacts are unchanged.
+The decimal point in `1234.56` matters. Dropping it turns a four-digit price into a six-digit one. [Version 0.1.1](https://www.npmjs.com/package/ru-procurement-toolkit/v/0.1.1) preserves it, and treats a malformed URL escape as an invalid input rather than throwing a `URIError`.
+
+![A dot or comma yields the same amount, and an EIS identifier retains its leading zero.](assets/inputs.png)
 
 ## Usage
 
